@@ -1,0 +1,20 @@
+namespace project
+{
+
+struct Saturator_networkdata: public scriptnode::dll::InterpretedNetworkData
+{
+	String getId() const override
+	{
+		return "Saturator";
+	}
+	bool isModNode() const override
+	{
+		return false;
+	}
+	String getNetworkData() const override
+	{
+		return "822.nT6K8CFyMTVF.XPWbUB7PpFOuRN3T.PR22Fb5MSBZlW49iXLLHZNMdF3kiNOGNRThMj+OAfT.HE.Q5sGOGydokaumcL6awnAaM0QHjWW4aaVstGZKpm2yt1bFlBlvqsxVLcONSYq.esWgu7d8SDBvqyv2s2qneb19bY6DjfWSQhGuViGqI6WB3YdKEVT4qlotmrLADZA5z8z4trUfwco6leWC+Xf77JKFadtvOBuu4hcwAPsGzJTMpRklTXAu94vWXHx2KssVlcMWz8UvAbXn2L8KML616bfgFDFiIi0pjnLJoFkHoRznnXzbNoOPPEdsFWioVNQJiUpLJWni6jlmmhxFfA3.48p7pKbkG+Inq7rECm4b.Bfbi0R10RjW2Q.cxTIwVF9lo7rLLD4cuA1OfhjhRnmYUhVqUIM5YBTcB05n3870sBL6Vz8TblzPDNtOEGYGUlysg+UfjhjnRlyIPzXsNmB.e7jo7Lvull0Zx4vZAjN6a9DvB5YmI6ZkCXvfFeLZfY.Ff.B.n.T..HwLqt6vfQ13jFiwZOgcLEv3E.Cf7TbWkgtYc6R8YwayvMZl7oLlA3Q43GTxEFkLriCjFESkw3P3oNkBK9f.0AB5IQijIjMyGGytwFmUnDJRhKkCcCIcZQxvsIg3qHODAGUrFLSfjDhSLoRWaboxD5Hs34sL9vslNOqbdaonjUzPjPB6ZGt.HfAGxOdWusRif.2dfzLVnAy6lVN.9gcaDzY7phy.6QtOFjDfxVtvny1qA+.BCH6742JYgtFDbGRpxrDgliCVP2CtHqROzQ.Y4fiWn4feZn7vuA4xOREkBIxnBBfEHo.vnF4gbPvqfWF58gfZEnrPbvVXcnwCb.RCNLHDEn8lYvNyQvyU+tF18pKuUMfjDBKk1lKDs3xz3gEL.ZyJK1A64WDqZrKjEu8.vlc4acyZ0hCUHUr6LfrhkoHSlbvhHKb70V5c5SANt5CKsnmfYCwvbCFJijvA7n+eVX6xf5f4qxoxLHeescAZQDgCjhFnUz2ujO1zEFal.ByXmW8Csd24fw5kAH2GTfPVJGvHbQujsviaEu3.yMRJ2XKyBwoqCP+.7zA";
+	}
+};
+}
+
